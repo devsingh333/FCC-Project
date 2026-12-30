@@ -143,8 +143,8 @@ If all 800 students open CloudWise simultaneously:
 
 ## 7. Important Links
 
-- **Live Demo (Frontend):** _(Add your Vercel deployment URL here after deploying)_
-- **Health Endpoint (`/health`):** _(Add `https://<your-vercel-domain>/health` here after deploying)_
+- **Live Demo (Frontend):** https://fcc-project-ebon.vercel.app
+- **Health Endpoint (`/health`):** https://fcc-project-ebon.vercel.app/health
 - **GitHub Repository:** https://github.com/devsingh333/FCC-Project.git
 - **Demo Video (2–3 min):** _(Add your unlisted YouTube or Google Drive link here)_
 
